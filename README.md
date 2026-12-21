@@ -1,0 +1,45 @@
+# Google Cloud Professional Agentic Architect — POC Projects
+
+Proof-of-concept projects built while preparing for the Google Cloud
+Professional Agentic Architect certification (Hack2skill Agentic Architect
+Accelerator India, Fast Track).
+
+Background: Data Architect (Azure, Databricks, Snowflake) moving into
+agentic architecture on Google Cloud. Each POC maps to an exam domain and
+ends with something runnable, evaluated, or deployed — not just notes.
+
+## Structure
+
+| Folder | Exam domain | Weight |
+|---|---|---|
+| `01-low-code-agents/` | Building agents using low-code tools | ~13% |
+| `02-coding-agents/` | Using coding agents for application development | ~17% |
+| `03-custom-agents-adk/` | Developing custom agents (ADK) | ~33% |
+| `04-evaluation-deployment/` | Evaluating and deploying agentic workflows | ~22% |
+| `05-security-governance/` | Securing and governing agentic workflows | ~15% |
+| `notes/` | Study notes, Azure → Google Cloud mappings, exam-guide summaries | — |
+
+## Planned POCs
+
+- [ ] Low-code agent in Gemini Enterprise / Workflow Builder, with notes on its limits vs ADK
+- [ ] Coding-agent workflow: scaffold and ship a small Python service with Antigravity / Agents CLI
+- [ ] First ADK agent: tool-using data agent querying BigQuery
+- [ ] RAG agent over architecture documents (Agent Search / Vector Search)
+- [ ] Multi-agent system: coordinator + RAG sub-agent + tool sub-agent, MCP tools, one sub-agent exposed via A2A
+- [ ] Sessions and Memory Bank: agent that remembers user preferences across sessions
+- [ ] Evaluation: golden dataset + ADK evalset with trajectory checks
+- [ ] Deployment: Agent Runtime vs Cloud Run comparison, tracing with Cloud Trace
+- [ ] Governance: Agent Identity with least-privilege IAM, Agent Gateway, Model Armor, human approval for irreversible actions
+
+## Capstone
+
+A governed data-architecture assistant: coordinator ADK agent delegating to a
+RAG sub-agent over architecture documents and a tool sub-agent querying
+BigQuery, with Memory Bank, MCP tool connections, an evalset, read-only
+Agent Identity, and full tracing.
+
+## Conventions
+
+- One folder per POC with its own README: problem, architecture, how to run, what I learned
+- Python 3.10+, virtual environment per POC, dependencies pinned in `requirements.txt`
+- No credentials in the repo — environment variables and Application Default Credentials only
