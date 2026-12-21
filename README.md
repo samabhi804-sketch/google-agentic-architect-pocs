@@ -23,7 +23,7 @@ ends with something runnable, evaluated, or deployed — not just notes.
 
 - [ ] Low-code agent in Gemini Enterprise / Workflow Builder, with notes on its limits vs ADK
 - [ ] Coding-agent workflow: scaffold and ship a small Python service with Antigravity / Agents CLI
-- [ ] First ADK agent: tool-using data agent querying BigQuery
+- [x] First ADK agent: data-platform assistant with catalog, pipeline-status, and query-cost tools (`03-custom-agents-adk/01-first-adk-agent/`)
 - [ ] RAG agent over architecture documents (Agent Search / Vector Search)
 - [ ] Multi-agent system: coordinator + RAG sub-agent + tool sub-agent, MCP tools, one sub-agent exposed via A2A
 - [ ] Sessions and Memory Bank: agent that remembers user preferences across sessions
