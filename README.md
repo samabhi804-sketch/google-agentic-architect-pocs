@@ -24,7 +24,7 @@ ends with something runnable, evaluated, or deployed — not just notes.
 - [ ] Low-code agent in Gemini Enterprise / Workflow Builder, with notes on its limits vs ADK
 - [ ] Coding-agent workflow: scaffold and ship a small Python service with Antigravity / Agents CLI
 - [x] First ADK agent: data-platform assistant with catalog, pipeline-status, and query-cost tools (`03-custom-agents-adk/01-first-adk-agent/`)
-- [ ] RAG agent over architecture documents (Agent Search / Vector Search)
+- [x] RAG agent over architecture documents (`03-custom-agents-adk/03-rag-agent/`; local TF-IDF index, Agent Search / Vector Search swap-in pending programme credits)
 - [ ] Multi-agent system: coordinator + RAG sub-agent + tool sub-agent, MCP tools, one sub-agent exposed via A2A
 - [x] Sessions and memory: agent that remembers user preferences across sessions (`03-custom-agents-adk/02-sessions-memory/`; in-memory services, Memory Bank swap-in pending programme credits)
 - [ ] Evaluation: golden dataset + ADK evalset with trajectory checks
