@@ -43,3 +43,4 @@ Agent Identity, and full tracing.
 - One folder per POC with its own README: problem, architecture, how to run, what I learned
 - Python 3.10+, virtual environment per POC, dependencies pinned in `requirements.txt`
 - No credentials in the repo — environment variables and Application Default Credentials only
+- Changes land via pull request: one branch per POC (`poc/03-rag-agent`), PR describes what was built, what was tested, and what is still pending; merge after checks pass
