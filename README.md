@@ -27,7 +27,7 @@ ends with something runnable, evaluated, or deployed — not just notes.
 - [x] RAG agent over architecture documents (`03-custom-agents-adk/03-rag-agent/`; local TF-IDF index, Agent Search / Vector Search swap-in pending programme credits)
 - [x] Multi-agent system: coordinator + RAG sub-agent + tool sub-agent (`03-custom-agents-adk/04-multi-agent-coordinator/`; both `sub_agents` transfer and `AgentTool` patterns, MCP tools and A2A exposure pending capstone)
 - [x] Sessions and memory: agent that remembers user preferences across sessions (`03-custom-agents-adk/02-sessions-memory/`; in-memory services, Memory Bank swap-in pending programme credits)
-- [ ] Evaluation: golden dataset + ADK evalset with trajectory checks
+- [x] Evaluation: 12-case evalset for POC 01, deterministic + trajectory/rubric (`04-evaluation-deployment/05-evalset/`; offline scorer + ADK EvalSet JSON, live judged run pending API key/credits)
 - [ ] Deployment: Agent Runtime vs Cloud Run comparison, tracing with Cloud Trace
 - [ ] Governance: Agent Identity with least-privilege IAM, Agent Gateway, Model Armor, human approval for irreversible actions
 
