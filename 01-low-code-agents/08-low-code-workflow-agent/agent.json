@@ -1,0 +1,30 @@
+{
+  "name": "data-platform-assistant-lowcode",
+  "description": "Declarative Workflow Builder style agent over the data catalog",
+  "model": "gemini-2.5-flash",
+  "guardrails": {
+    "max_steps": 4,
+    "allowed_tools": ["lookup_dataset", "pipeline_status", "estimate_query_cost"],
+    "require_approval_tools": ["estimate_query_cost"]
+  },
+  "fallback_response": "I can help with dataset lookup, pipeline status, or query cost.",
+  "intents": [
+    {"name": "dataset_lookup",
+     "phrases": ["who owns", "dataset", "schema of", "owner of"],
+     "tool": "lookup_dataset",
+     "args_from": {"dataset": "last_token"},
+     "response_template": "{dataset} is owned by {owner} ({rows} rows, {freshness})."},
+    {"name": "pipeline_health",
+     "phrases": ["pipeline", "last run", "did the load", "status of"],
+     "tool": "pipeline_status",
+     "args_from": {"pipeline": "last_token"},
+     "condition": {"field": "status", "op": "eq", "value": "failed",
+                   "then": "ALERT: {pipeline} failed at {stage}. Page the owner.",
+                   "else": "{pipeline} last run: {status} in {duration_min} min."}},
+    {"name": "cost_estimate",
+     "phrases": ["cost", "how much", "credits", "scan"],
+     "tool": "estimate_query_cost",
+     "args_from": {"dataset": "last_token"},
+     "response_template": "Scanning {dataset} costs about {credits} credits."}
+  ]
+}
