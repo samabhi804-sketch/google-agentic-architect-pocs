@@ -21,7 +21,7 @@ ends with something runnable, evaluated, or deployed — not just notes.
 
 ## Planned POCs
 
-- [ ] Low-code agent in Gemini Enterprise / Workflow Builder, with notes on its limits vs ADK
+- [x] Low-code agent: declarative Workflow Builder style config compiled to a runnable agent, limits vs ADK (`01-low-code-agents/08-low-code-workflow-agent/`; simulated builder, live Gemini Enterprise pending programme credits)
 - [ ] Coding-agent workflow: scaffold and ship a small Python service with Antigravity / Agents CLI
 - [x] First ADK agent: data-platform assistant with catalog, pipeline-status, and query-cost tools (`03-custom-agents-adk/01-first-adk-agent/`)
 - [x] RAG agent over architecture documents (`03-custom-agents-adk/03-rag-agent/`; local TF-IDF index, Agent Search / Vector Search swap-in pending programme credits)

@@ -1,0 +1,2 @@
+# stdlib only offline; live builder needs no local deps
+google-adk==2.17.1
