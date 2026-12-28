@@ -27,6 +27,7 @@ ends with something runnable, evaluated, or deployed — not just notes.
 - [x] RAG agent over architecture documents (`03-custom-agents-adk/03-rag-agent/`; local TF-IDF index, Agent Search / Vector Search swap-in pending programme credits)
 - [x] Multi-agent system: coordinator + RAG sub-agent + tool sub-agent (`03-custom-agents-adk/04-multi-agent-coordinator/`; both `sub_agents` transfer and `AgentTool` patterns, MCP tools and A2A exposure pending capstone)
 - [x] Sessions and memory: agent that remembers user preferences across sessions (`03-custom-agents-adk/02-sessions-memory/`; in-memory services, Memory Bank swap-in pending programme credits)
+- [x] Custom skills: SKILL.md playbooks with progressive disclosure — Level 1 catalog in prompt, body/reference/script loaded on demand (`03-custom-agents-adk/07-custom-skills/`; live model run pending API key/credits)
 - [ ] Evaluation: golden dataset + ADK evalset with trajectory checks
 - [ ] Deployment: Agent Runtime vs Cloud Run comparison, tracing with Cloud Trace
 - [x] Governance: guardrail layer for tool calls — role allowlist/scopes, human approval, PII redaction, injection screen, caps, audit log, kill switch (`05-security-governance/06-governance-guardrails/`; Agent Identity / Model Armor / Agent Gateway swap-in pending programme credits)
