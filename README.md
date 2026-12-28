@@ -29,7 +29,7 @@ ends with something runnable, evaluated, or deployed — not just notes.
 - [x] Sessions and memory: agent that remembers user preferences across sessions (`03-custom-agents-adk/02-sessions-memory/`; in-memory services, Memory Bank swap-in pending programme credits)
 - [ ] Evaluation: golden dataset + ADK evalset with trajectory checks
 - [ ] Deployment: Agent Runtime vs Cloud Run comparison, tracing with Cloud Trace
-- [ ] Governance: Agent Identity with least-privilege IAM, Agent Gateway, Model Armor, human approval for irreversible actions
+- [x] Governance: guardrail layer for tool calls — role allowlist/scopes, human approval, PII redaction, injection screen, caps, audit log, kill switch (`05-security-governance/06-governance-guardrails/`; Agent Identity / Model Armor / Agent Gateway swap-in pending programme credits)
 
 ## Capstone
 
