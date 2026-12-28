@@ -22,7 +22,7 @@ ends with something runnable, evaluated, or deployed — not just notes.
 ## Planned POCs
 
 - [ ] Low-code agent in Gemini Enterprise / Workflow Builder, with notes on its limits vs ADK
-- [ ] Coding-agent workflow: scaffold and ship a small Python service with Antigravity / Agents CLI
+- [x] Coding-agent workflow: spec -> plan -> scaffold -> tests -> review gate -> iterate, shipping a stdlib pipeline-status API (`02-coding-agents/09-coding-agent-workflow/`; deterministic offline loop, Antigravity / Agents CLI live run pending programme credits)
 - [x] First ADK agent: data-platform assistant with catalog, pipeline-status, and query-cost tools (`03-custom-agents-adk/01-first-adk-agent/`)
 - [x] RAG agent over architecture documents (`03-custom-agents-adk/03-rag-agent/`; local TF-IDF index, Agent Search / Vector Search swap-in pending programme credits)
 - [x] Multi-agent system: coordinator + RAG sub-agent + tool sub-agent (`03-custom-agents-adk/04-multi-agent-coordinator/`; both `sub_agents` transfer and `AgentTool` patterns, MCP tools and A2A exposure pending capstone)
